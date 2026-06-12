@@ -1,0 +1,553 @@
+{
+  "splash": {
+    "tagline": "لا يجب أن يُهدر الطعام"
+  },
+  "onboarding": [
+    {
+      "title": "لا يجب أن يُهدر الطعام",
+      "subtitle": "اكتشف الطعام الفائض من المحلات المحلية بأسعار مخفضة"
+    },
+    {
+      "title": "وفّر المال وساعد الكوكب",
+      "subtitle": "قلل هدر الطعام وتتبع تأثيرك الإيجابي"
+    },
+    {
+      "title": "شارك مع الآخرين",
+      "subtitle": "تبرع بالوجبات للجمعيات الخيرية المحلية بسهولة"
+    },
+    {
+      "title": "انضم إلى المجتمع",
+      "subtitle": "مشترون وبائعون وجمعيات خيرية يعملون معاً"
+    }
+  ],
+  "skip": "تخطّ",
+  "next": "التالي",
+  "getStarted": "ابدأ الآن",
+  "roleSelection": {
+    "title": "كيف ستستخدم LeftO؟",
+    "subtitle": "اختر دورك للبدء"
+  },
+  "roles": {
+    "buyer": {
+      "label": "مشترٍ",
+      "description": "اعثر على طعام بأسعار معقولة بالقرب منك"
+    },
+    "seller": {
+      "label": "بائع",
+      "description": "بع الفائض وقلل الهدر"
+    },
+    "charity": {
+      "label": "جمعية خيرية",
+      "description": "استقبل التبرعات ووزّعها"
+    }
+  },
+  "getStartedScreen": {
+    "title": "هل أنت مستعد للتغيير؟",
+    "subtitle": "انضم إلى آلاف الأشخاص في مكافحة هدر الطعام معاً",
+    "createAccount": "إنشاء حساب",
+    "signIn": "تسجيل الدخول"
+  },
+  "home": {
+    "greeting": "أهلاً 👋",
+    "searchPlaceholder": "ابحث عن متاجر أو حقائب…",
+    "co2Saved": "CO₂ موفّر",
+    "moneySaved": "المال الموفّر",
+    "donations": "التبرعات",
+    "surpriseBags": "حقائب الطعام بالقرب منك",
+    "parcels": "الطرود والبقالة",
+    "popularToday": "الأكثر طلباً اليوم",
+    "seeAll": "عرض الكل",
+    "loading": "جاري التحميل…",
+    "error": "تعذّر تحميل القوائم. يرجى المحاولة مجدداً",
+    "retry": "إعادة المحاولة",
+    "nothingAvailable": "لا يوجد شيء متاح الآن",
+    "left": "متبقي",
+    "almostGone": "على وشك النفاد!",
+    "surpriseBag": "حقيبة طعام",
+    "specificParcel": "طرد محدد",
+    "soldOut": "نفد المخزون",
+    "allergenWarning": "يحتوي على مسببات حساسية",
+    "favorite": "مفضلة",
+    "unfavorite": "إلغاء المفضلة"
+  },
+  "search": {
+    "placeholder": "ابحث عن متجر أو وجبة...",
+    "initial": "ابدأ بالبحث عن وجبتك 🍽️",
+    "noResults": "لا توجد نتائج لـ \"{query}\"",
+    "noFilterResults": "لا توجد متاجر تطابق الفلاتر",
+    "error": "حدث خطأ، حاول مجدداً",
+    "retry": "إعادة المحاولة",
+    "clearSearch": "مسح البحث",
+    "filters": "الفلاتر"
+  },
+  "filters": {
+    "title": "الفلاتر",
+    "category": "الفئة",
+    "freshness": "الطازجية",
+    "priceRange": "نطاق السعر",
+    "distance": "المسافة",
+    "sortBy": "الترتيب حسب",
+    "clearFilters": "مسح الفلاتر",
+    "seeResults": "عرض النتائج",
+    "eatToday": "أكل اليوم",
+    "freshTonight": "طازج الليلة",
+    "good1_2Days": "جيد 1-2 أيام",
+    "all": "الكل",
+    "meals": "وجبات",
+    "breadPastries": "خبز ومعجنات",
+    "groceries": "بقالة",
+    "mixed": "متنوع",
+    "rating": "التقييم",
+    "price": "السعر",
+    "distanceSort": "المسافة",
+    "km1": "1 كم",
+    "km5": "5 كم",
+    "km10": "10 كم",
+    "priceLabel": "{min} شيكل – {max} شيكل"
+  },
+  "browse": {
+    "listView": "قائمة",
+    "mapView": "خريطة",
+    "noSellersNearby": "لا يوجد بائعون في هذه المنطقة",
+    "locationDenied": "تم رفض الوصول للموقع — عرض منطقة نابلس",
+    "reserve": "احجز",
+    "donate": "تبرع",
+    "itemsLeft": "{count} متبقي",
+    "pickupWindow": "الاستلام {start} – {end}",
+    "distanceKm": "على بُعد {dist} كم",
+    "surpriseBag": "حقيبة طعام",
+    "specificParcel": "طرد محدد",
+    "soldOut": "نفد المخزون",
+    "recenter": "موقعي",
+    "mapError": "تعذّر تحميل البائعين. انقر للمحاولة مجدداً.",
+    "retry": "إعادة المحاولة"
+  },
+  "storeDetails": {
+    "title": "تفاصيل المتجر",
+    "loading": "جاري تحميل التفاصيل…",
+    "error": "تعذّر تحميل التفاصيل. يرجى المحاولة مجدداً",
+    "retry": "إعادة المحاولة",
+    "pickupWindow": "وقت الاستلام",
+    "itemsLeft": "متبقي",
+    "about": "عن هذا العرض",
+    "allergens": "معلومات مسببات الحساسية",
+    "rating": "التقييم",
+    "reviews": "تقييمات",
+    "location": "الموقع",
+    "noAddress": "العنوان غير متاح",
+    "reserve": "احجز الآن",
+    "donate": "تبرع لجمعية خيرية",
+    "soldOut": "نفد المخزون",
+    "originalPrice": "السعر الأصلي",
+    "freshToday": "طازج اليوم",
+    "eatSoon": "كُل قريباً",
+    "lastChance": "فرصة أخيرة",
+    "mapPlaceholder": "عرض الخريطة قريباً",
+    "surpriseBag": "حقيبة طعام",
+    "specificParcel": "طرد محدد",
+    "noDescription": "لا يوجد وصف متاح.",
+    "reservedSuccess": "تم الحجز بنجاح!",
+    "donatedSuccess": "تم التبرع بنجاح!",
+    "reviewsTitle": "التقييمات",
+    "noReviews": "لا توجد تقييمات بعد",
+    "anonymous": "مجهول"
+  },
+  "allergyPreferences": {
+    "title": "تفضيلات الحساسية",
+    "subtitle": "اختر المواد التي تريد تجنبها. سنستخدم هذه المعلومات لإبراز الخيارات الآمنة لك.",
+    "stepLabel": "٥ من ٦",
+    "continue": "متابعة",
+    "skip": "تخطّ الآن",
+    "chips": {
+      "gluten": "غلوتين",
+      "dairy": "ألبان",
+      "nuts": "مكسرات",
+      "eggs": "بيض",
+      "seafood": "مأكولات بحرية",
+      "soy": "صويا",
+      "sesame": "سمسم",
+      "vegetarian": "نباتي",
+      "vegan": "نباتي صارم",
+      "halal_only": "حلال فقط"
+    }
+  },
+  "charityReg": {
+    "orgName": "اسم المنظمة",
+    "description": "الوصف",
+    "region": "المنطقة",
+    "contactPhone": "رقم التواصل",
+    "uploadDoc": "رفع وثيقة التسجيل",
+    "uploadSuccess": "تم رفع الوثيقة بنجاح",
+    "uploadError": "فشل رفع الوثيقة. تحقق من نوع الملف والحجم (الحد الأقصى 5 ميغابايت).",
+    "submitPending": "✅ اكتمل التسجيل! تم التحقق من منظمتك وهي الآن نشطة.",
+    "next": "التالي",
+    "submit": "إرسال",
+    "orgNamePlaceholder": "مثال: جمعية البركة الخيرية",
+    "descriptionPlaceholder": "صف منظمتك وكيف تساعد المجتمع…",
+    "contactPhonePlaceholder": "مثال: 0590000000",
+    "selectDoc": "اختر ملف الوثيقة",
+    "chooseOnMap": "اختر على الخريطة",
+    "tapToOpenMap": "اضغط لفتح الخريطة وتثبيت موقعك",
+    "tapToChange": "اضغط للتغيير",
+    "uploading": "جاري رفع الوثيقة…",
+    "submitting": "جاري إرسال الطلب…",
+    "approvalNote": "إذا تطابق رقم تسجيلك مع سجلاتنا، سيتم تفعيل حسابك فوراً.",
+    "screenTitle": "تفاصيل المنظمة",
+    "screenSubtitle": "أخبرنا عن منظمتك الخيرية",
+    "docScreenTitle": "وثيقة التسجيل",
+    "docScreenSubtitle": "ارفع شهادة تسجيل جمعيتك الرسمية",
+    "docHint": "المقبول: JPEG أو PNG أو PDF — الحد الأقصى 5 ميغابايت",
+    "retryUpload": "إعادة رفع الوثيقة",
+    "locationLabel": "منطقة المنظمة",
+    "registrationNumber": "رقم التسجيل",
+    "registrationNumberPlaceholder": "مثال: MOI-10002",
+    "registrationNumberHint": "رقم تسجيلكم الرسمي الصادر عن وزارة الداخلية (قانون رقم 1 لعام 2000)",
+    "regionPlaceholder": "مثال: نابلس",
+    "validationOrgName": "يرجى إدخال اسم المنظمة",
+    "validationDescription": "يرجى وصف منظمتك",
+    "validationRegion": "يرجى إدخال المحافظة أو المنطقة",
+    "validationRegistrationNumber": "يرجى إدخال رقم التسجيل الصادر عن وزارة الداخلية",
+    "validationLocation": "يرجى تحديد موقع منظمتك على الخريطة",
+    "validationPhone": "يرجى إدخال رقم التواصل",
+    "validationDoc": "يرجى رفع وثيقة التسجيل"
+  },
+  "checkout": {
+    "title": "الدفع",
+    "quantity": "الكمية",
+    "perItem": "للقطعة",
+    "total": "المجموع",
+    "cashOnPickup": "الدفع عند الاستلام",
+    "cashNote": "ادفع نقداً عند استلام طلبك",
+    "terms": "بالحجز، أنت توافق على شروطنا وأحكامنا",
+    "reserve": "احجز الآن",
+    "donate": "تبرع لجمعية خيرية",
+    "loading": "جاري المعالجة…",
+    "error": "حدث خطأ. يرجى المحاولة مجدداً.",
+    "today": "اليوم",
+    "pickup": "وقت الاستلام",
+    "itemsAvailable": "{count} متاح"
+  },
+  "impactCelebration": {
+    "titleReserve": "عمل رائع!",
+    "titleDonate": "تبرع مذهل!",
+    "subtitleReserve": "لقد أنقذت طعاماً من الهدر للتو.",
+    "subtitleDonate": "ساعدت للتو في إطعام شخص محتاج.",
+    "co2Label": "CO₂ موفّر",
+    "co2Grams": "غ",
+    "co2Kg": "كغ",
+    "equivalent": "كأنك لم تقد السيارة {km} كم",
+    "moneySaved": "وفّرت ₪{amount}",
+    "points": "+{pts} نقطة",
+    "badgeEarned": "شارة جديدة!",
+    "viewDetails": "تفاصيل الطلب",
+    "backHome": "العودة للرئيسية"
+  },
+  "orderConfirmed": {
+    "title": "تم تأكيد الحجز!",
+    "subtitle": "طلبك محجوز. استلمه قبل انتهاء الوقت!",
+    "orderId": "رقم الطلب",
+    "store": "المتجر",
+    "pickup": "وقت الاستلام",
+    "quantity": "الكمية",
+    "total": "المجموع",
+    "cashReminder": "تذكّر: ادفع نقداً عند استلام طلبك",
+    "backHome": "العودة للرئيسية"
+  },
+  "charitySelector": {
+    "title": "اختر جمعية خيرية",
+    "subtitle": "اختر جمعية خيرية لتلقي تبرعك",
+    "verified": "موثّقة",
+    "loading": "جاري تحميل الجمعيات…",
+    "error": "تعذّر تحميل الجمعيات. يرجى المحاولة مجدداً.",
+    "retry": "إعادة المحاولة",
+    "empty": "لا توجد جمعيات متاحة",
+    "confirm": "تأكيد التبرع",
+    "cancel": "إلغاء",
+    "selected": "تم الاختيار",
+    "selectToConfirm": "اختر جمعية خيرية أعلاه للمتابعة"
+  },
+  "donationConfirmed": {
+    "title": "تم إرسال التبرع!",
+    "subtitle": "تبرعك في طريقه!",
+    "thankYou": "شكراً لك على إحداث فرق!",
+    "charity": "الجمعية الخيرية",
+    "item": "العنصر",
+    "quantity": "الكمية",
+    "pickup": "وقت الاستلام",
+    "backHome": "العودة للرئيسية"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "points": "نقطة",
+    "co2Saved": "CO₂ موفّر",
+    "kg": "كغم",
+    "badges": "شاراتي",
+    "noBadges": "لا توجد شارات بعد",
+    "tabs": {
+      "orders": "الطلبات",
+      "donations": "التبرعات"
+    },
+    "ordersEmpty": "لا توجد طلبات مكتملة بعد",
+    "donationsEmpty": "لا توجد تبرعات بعد",
+    "leaveReview": "اترك تقييماً",
+    "status": {
+      "COMPLETED": "مكتمل",
+      "RESERVED": "محجوز",
+      "CANCELLED": "ملغى"
+    },
+    "review": {
+      "title": "قيّم تجربتك",
+      "ratingOverall": "عام",
+      "ratingPickup": "الاستلام",
+      "ratingQuality": "الجودة",
+      "ratingVariety": "التنوع",
+      "commentPlaceholder": "أضف تعليقاً (اختياري)",
+      "submit": "إرسال التقييم",
+      "submitting": "جاري الإرسال…",
+      "success": "تم إرسال التقييم!",
+      "alreadyReviewed": "تم التقييم مسبقاً",
+      "error": "حدث خطأ ما"
+    },
+    "signOut": "تسجيل الخروج",
+    "loading": "جاري تحميل الملف الشخصي…",
+    "error": "تعذّر تحميل الملف الشخصي. يرجى المحاولة مجدداً.",
+    "retry": "إعادة المحاولة"
+  },
+  "listingForm": {
+    "createTitle": "إضافة قائمة",
+    "editTitle": "تعديل القائمة",
+    "publish": "نشر القائمة",
+    "save": "حفظ التغييرات",
+    "saving": "جاري الحفظ…",
+    "fields": {
+      "title": "عنوان القائمة",
+      "titlePlaceholder": "مثال: حقيبة طعام المساء",
+      "type": "نوع القائمة",
+      "category": "الفئة",
+      "pricing": "السعر (₪)",
+      "original": "السعر الأصلي",
+      "discounted": "السعر المخفض",
+      "quantity": "الكمية المتاحة",
+      "pickupWindow": "نافذة الاستلام (HH:MM)",
+      "from": "من",
+      "to": "إلى",
+      "freshness": "طازجية المنتج",
+      "allergenNote": "ملاحظة المواد المسببة للحساسية",
+      "allergenPlaceholder": "مثال: يحتوي على غلوتين والمكسرات…",
+      "photoUrl": "رابط الصورة",
+      "optional": "(اختياري)"
+    },
+    "types": {
+      "MEAL_BAG": "حقيبة طعام",
+      "SPECIFIC_PARCEL": "طرد محدد"
+    },
+    "categories": {
+      "MEALS": "وجبات",
+      "BREAD_AND_PASTRIES": "خبز ومعجنات",
+      "GROCERIES": "بقالة",
+      "MIXED": "متنوع"
+    },
+    "freshness": {
+      "eat_today": "أكله اليوم",
+      "fresh_tonight": "طازج الليلة",
+      "good_1_2_days": "يوم أو يومان"
+    },
+    "errors": {
+      "generic": "حدث خطأ ما. يرجى المحاولة مجدداً."
+    }
+  },
+  "community": {
+    "suspendedMeals": "وجبات معلقة 💚",
+    "suspendedMealsBadge": "مجاناً",
+    "ramadanBags": "حقائب رمضان 🌙",
+    "ramadanBanner": "رمضان مبارك — شارك إفطارك",
+    "postMeal": "شارك وجبة مجانية",
+    "postMealTitle": "عنوان الوجبة",
+    "postMealTitlePlaceholder": "مثال: غداء منزلي اليوم",
+    "postMealQty": "الكمية",
+    "postMealPickupFrom": "وقت الاستلام من (HH:MM)",
+    "postMealPickupTo": "وقت الاستلام إلى (HH:MM)",
+    "postMealSubmit": "مشاركة الوجبة",
+    "postMealSubmitting": "جاري المشاركة…",
+    "postMealSuccess": "تمت المشاركة! سيأخذها أحد قريباً.",
+    "postMealError": "تعذّر مشاركة الوجبة. يرجى المحاولة مجدداً.",
+    "claim": "احجز",
+    "claiming": "جاري الحجز…",
+    "claimSuccess": "تم الحجز! استلمها قريباً.",
+    "claimError": "تعذّر الحجز. يرجى المحاولة مجدداً.",
+    "freeLabel": "مجاناً",
+    "empty": "لا توجد وجبات مجانية الآن",
+    "emptySub": "كن أول من يشارك!",
+    "emptyRamadan": "لا توجد حقائب رمضان الآن"
+  },
+  "sellerOrders": {
+    "title": "الطلبات",
+    "loading": "جاري تحميل الطلبات…",
+    "error": "تعذّر تحميل الطلبات. يرجى المحاولة مجدداً.",
+    "retry": "إعادة المحاولة",
+    "empty": "لا توجد طلبات بعد",
+    "emptySub": "ستظهر هنا طلبات المشترين",
+    "buyer": "المشتري",
+    "qty": "الكمية",
+    "total": "المجموع",
+    "status": {
+      "RESERVED": "محجوز",
+      "COMPLETED": "تم الاستلام",
+      "CANCELLED": "ملغى",
+      "DONATED": "تم التبرع"
+    }
+  },
+  "sellerSettings": {
+    "title": "إعدادات المتجر",
+    "businessName": "اسم المتجر",
+    "description": "الوصف",
+    "phone": "رقم التواصل",
+    "website": "الموقع الإلكتروني",
+    "save": "حفظ التغييرات",
+    "saving": "جاري الحفظ…",
+    "success": "تم حفظ الإعدادات!",
+    "error": "تعذّر حفظ الإعدادات. يرجى المحاولة مجدداً."
+  },
+  "sellerDonate": {
+    "title": "التبرع بالفائض",
+    "subtitle": "اختر جمعية خيرية لاستقبال تبرعك من الطعام الفائض",
+    "selectCharity": "اختر جمعية خيرية",
+    "quantity": "الكمية للتبرع",
+    "selectListing": "اختر القائمة",
+    "donate": "تبرع الآن",
+    "donating": "جاري التبرع…",
+    "success": "تم إرسال التبرع بنجاح!",
+    "error": "تعذّر إرسال التبرع. يرجى المحاولة مجدداً.",
+    "loading": "جاري تحميل الجمعيات…",
+    "fetchError": "تعذّر تحميل الجمعيات.",
+    "noCharities": "لا توجد جمعيات متاحة"
+  },
+  "charityDashboard": {
+    "title": "لوحة تحكم الجمعية",
+    "tabs": {
+      "pending": "قيد الانتظار",
+      "history": "السجل"
+    },
+    "stats": {
+      "total": "المجموع",
+      "pending": "قيد الانتظار",
+      "confirmed": "مؤكدة",
+      "pickedUp": "تم الاستلام"
+    },
+    "empty": {
+      "pending": "لا توجد تبرعات معلقة",
+      "pendingSub": "ستظهر هنا تبرعات البائعين",
+      "history": "لا يوجد سجل تبرعات بعد",
+      "historySub": "ستظهر هنا التبرعات المؤكدة والمكتملة"
+    },
+    "donationFrom": "من",
+    "qty": "الكمية",
+    "pickup": "وقت الاستلام",
+    "status": {
+      "PENDING": "قيد الانتظار",
+      "CONFIRMED": "مؤكدة",
+      "PICKED_UP": "تم الاستلام",
+      "CANCELLED": "ملغاة"
+    },
+    "actions": {
+      "confirmPickup": "تأكيد الاستلام",
+      "uploadProof": "رفع إثبات",
+      "confirmWithProof": "تأكيد مع إثبات",
+      "confirming": "جاري التأكيد…"
+    },
+    "proofUploaded": "تم رفع الإثبات",
+    "successPickup": "تم تأكيد استلام التبرع!",
+    "successProof": "تم تأكيد التبرع مع الإثبات!",
+    "error": "حدث خطأ ما. يرجى المحاولة مجدداً.",
+    "loading": "جاري تحميل التبرعات…",
+    "fetchError": "تعذّر تحميل التبرعات. يرجى المحاولة مجدداً.",
+    "retry": "إعادة المحاولة"
+  },
+  "forgotPassword": {
+    "title": "نسيت كلمة المرور؟",
+    "subtitle": "أدخل رقم هاتفك وسنرسل لك رمز إعادة التعيين",
+    "phonePlaceholder": "أدخل رقم هاتفك",
+    "sendCode": "إرسال رمز التحقق",
+    "sending": "جاري الإرسال…",
+    "success": "تم إرسال الرمز إلى هاتفك",
+    "invalidPhone": "يرجى إدخال رقم هاتف صحيح (10 أرقام)",
+    "error": "تعذّر إرسال الرمز. يرجى المحاولة مجدداً."
+  },
+  "resetPassword": {
+    "title": "إعادة تعيين كلمة المرور",
+    "subtitle": "أدخل الرمز الذي أرسلناه واختر كلمة مرور جديدة",
+    "otpPlaceholder": "رمز مكوّن من 6 أرقام",
+    "newPasswordPlaceholder": "كلمة المرور الجديدة",
+    "confirmPasswordPlaceholder": "تأكيد كلمة المرور",
+    "reset": "إعادة تعيين كلمة المرور",
+    "resetting": "جاري التحديث…",
+    "success": "تم تغيير كلمة المرور. يرجى تسجيل الدخول.",
+    "invalidOtp": "يرجى إدخال رمز التحقق المكوّن من 6 أرقام",
+    "invalidPassword": "يجب أن تتكوّن كلمة المرور من 6 أحرف على الأقل",
+    "passwordMismatch": "كلمتا المرور غير متطابقتين",
+    "error": "تعذّر إعادة تعيين كلمة المرور. يرجى المحاولة مجدداً."
+  },
+  "admin": {
+    "title": "لوحة الإدارة",
+    "subtitle": "إدارة LeftO",
+    "tabs": {
+      "sellers": "البائعون",
+      "charities": "الجمعيات",
+      "users": "المستخدمون"
+    },
+    "sellers": {
+      "sectionTitle": "طلبات البائعين المعلّقة",
+      "empty": "لا توجد طلبات بائعين معلّقة",
+      "approveTitle": "الموافقة على البائع",
+      "rejectTitle": "رفض البائع",
+      "loading": "تعذّر تحميل طلبات البائعين."
+    },
+    "charities": {
+      "sectionTitle": "طلبات الجمعيات المعلّقة",
+      "empty": "لا توجد طلبات جمعيات معلّقة",
+      "approveTitle": "الموافقة على الجمعية",
+      "rejectTitle": "رفض الجمعية",
+      "loading": "تعذّر تحميل طلبات الجمعيات."
+    },
+    "users": {
+      "sectionTitle": "جميع المستخدمين",
+      "empty": "لم يُعثر على مستخدمين",
+      "loading": "تعذّر تحميل المستخدمين.",
+      "detailTitle": "تفاصيل المستخدم"
+    },
+    "actions": {
+      "approve": "موافقة",
+      "reject": "رفض",
+      "viewDoc": "عرض",
+      "retry": "إعادة المحاولة",
+      "signOut": "تسجيل الخروج",
+      "cancel": "إلغاء",
+      "confirm": "تأكيد"
+    },
+    "applied": "تاريخ التقديم",
+    "joined": "تاريخ الانضمام",
+    "verifiedSeller": "بائع موثّق",
+    "verifiedCharity": "جمعية موثّقة"
+  },
+  "favorites": {
+    "title": "المفضلة",
+    "loading": "جاري تحميل المفضلة…",
+    "error": "تعذّر تحميل المفضلة. يرجى المحاولة مجدداً",
+    "retry": "إعادة المحاولة",
+    "emptyTitle": "لا توجد محلات محفوظة",
+    "emptySubtitle": "لا توجد محلات محفوظة بعد — ابدأ بحفظ المحلات!",
+    "browseStores": "تصفح المحلات",
+    "addedToast": "أُضيف للمفضلة ❤️",
+    "removedToast": "تمت الإزالة من المفضلة",
+    "errorToast": "حدث خطأ ما. يرجى المحاولة مجدداً.",
+    "surpriseBag": "حقيبة طعام",
+    "specificParcel": "طرد محدد",
+    "soldOut": "نفد المخزون",
+    "itemsLeft": "{count} متبقي",
+    "pickupWindow": "الاستلام {start} – {end}",
+    "distanceKm": "على بُعد {dist} كم",
+    "notificationOn": "الإشعارات مفعّلة",
+    "notificationOff": "الإشعارات مغلقة",
+    "removeFavorite": "إزالة من المفضلة"
+  }
+}

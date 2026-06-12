@@ -1,0 +1,553 @@
+{
+  "splash": {
+    "tagline": "Too good to waste"
+  },
+  "onboarding": [
+    {
+      "title": "Too good to waste",
+      "subtitle": "Discover surplus food from local stores at discounted prices"
+    },
+    {
+      "title": "Save money, help the planet",
+      "subtitle": "Reduce food waste and track your impact"
+    },
+    {
+      "title": "Share with others",
+      "subtitle": "Donate meals to local charities easily"
+    },
+    {
+      "title": "Join the community",
+      "subtitle": "Buyers, sellers, and charities working together"
+    }
+  ],
+  "skip": "Skip",
+  "next": "Next",
+  "getStarted": "Get Started",
+  "roleSelection": {
+    "title": "How will you use LeftO?",
+    "subtitle": "Choose your role to get started"
+  },
+  "roles": {
+    "buyer": {
+      "label": "Buyer",
+      "description": "Find affordable food near you"
+    },
+    "seller": {
+      "label": "Seller",
+      "description": "Sell surplus and reduce waste"
+    },
+    "charity": {
+      "label": "Charity",
+      "description": "Receive and distribute donations"
+    }
+  },
+  "getStartedScreen": {
+    "title": "Ready to make a difference?",
+    "subtitle": "Join thousands of people fighting food waste together",
+    "createAccount": "Create Account",
+    "signIn": "Sign In"
+  },
+  "home": {
+    "greeting": "Hello 👋",
+    "searchPlaceholder": "Search stores or bags…",
+    "co2Saved": "CO₂ Saved",
+    "moneySaved": "Money Saved",
+    "donations": "Donations",
+    "surpriseBags": "Surprise Bags Near You",
+    "parcels": "Parcels & Groceries",
+    "popularToday": "Popular Today",
+    "seeAll": "See all",
+    "loading": "Loading listings…",
+    "error": "Could not load listings. Please try again.",
+    "retry": "Retry",
+    "nothingAvailable": "Nothing available right now",
+    "left": "left",
+    "almostGone": "Almost gone!",
+    "surpriseBag": "Surprise Bag",
+    "specificParcel": "Specific Parcel",
+    "soldOut": "Sold Out",
+    "allergenWarning": "Contains allergens",
+    "favorite": "Favorite",
+    "unfavorite": "Unfavorite"
+  },
+  "search": {
+    "placeholder": "Search for a store or meal...",
+    "initial": "Start searching for your meal 🍽️",
+    "noResults": "No results for \"{query}\"",
+    "noFilterResults": "No stores match your filters",
+    "error": "Something went wrong, try again",
+    "retry": "Retry",
+    "clearSearch": "Clear search",
+    "filters": "Filters"
+  },
+  "filters": {
+    "title": "Filters",
+    "category": "Category",
+    "freshness": "Freshness",
+    "priceRange": "Price Range",
+    "distance": "Distance",
+    "sortBy": "Sort By",
+    "clearFilters": "Clear Filters",
+    "seeResults": "See Results",
+    "eatToday": "Eat Today",
+    "freshTonight": "Fresh Tonight",
+    "good1_2Days": "Good 1-2 Days",
+    "all": "All",
+    "meals": "Meals",
+    "breadPastries": "Bread & Pastries",
+    "groceries": "Groceries",
+    "mixed": "Mixed",
+    "rating": "Rating",
+    "price": "Price",
+    "distanceSort": "Distance",
+    "km1": "1 km",
+    "km5": "5 km",
+    "km10": "10 km",
+    "priceLabel": "{min} ILS – {max} ILS"
+  },
+  "browse": {
+    "listView": "List",
+    "mapView": "Map",
+    "noSellersNearby": "No sellers found in this area",
+    "locationDenied": "Location access denied — showing Nablus area",
+    "reserve": "Reserve",
+    "donate": "Donate",
+    "itemsLeft": "{count} left",
+    "pickupWindow": "Pickup {start} – {end}",
+    "distanceKm": "{dist} km away",
+    "surpriseBag": "Surprise Bag",
+    "specificParcel": "Specific Parcel",
+    "soldOut": "Sold Out",
+    "recenter": "My Location",
+    "mapError": "Could not load sellers. Tap to retry.",
+    "retry": "Retry"
+  },
+  "storeDetails": {
+    "title": "Store Details",
+    "loading": "Loading details…",
+    "error": "Could not load details. Please try again.",
+    "retry": "Retry",
+    "pickupWindow": "Pickup Window",
+    "itemsLeft": "items left",
+    "about": "About this listing",
+    "allergens": "Allergen Information",
+    "rating": "Rating",
+    "reviews": "reviews",
+    "location": "Location",
+    "noAddress": "Address not available",
+    "reserve": "Reserve Now",
+    "donate": "Donate to Charity",
+    "soldOut": "Sold Out",
+    "originalPrice": "Original",
+    "freshToday": "Fresh Today",
+    "eatSoon": "Eat Soon",
+    "lastChance": "Last Chance",
+    "mapPlaceholder": "Map view coming soon",
+    "surpriseBag": "Surprise Bag",
+    "specificParcel": "Specific Parcel",
+    "noDescription": "No description provided.",
+    "reservedSuccess": "Reserved successfully!",
+    "donatedSuccess": "Donated successfully!",
+    "reviewsTitle": "Reviews",
+    "noReviews": "No reviews yet",
+    "anonymous": "Anonymous"
+  },
+  "allergyPreferences": {
+    "title": "Allergy preferences",
+    "subtitle": "Select any allergens to avoid. We'll use this to highlight safe options for you.",
+    "stepLabel": "5 of 6",
+    "continue": "Continue",
+    "skip": "Skip for now",
+    "chips": {
+      "gluten": "Gluten",
+      "dairy": "Dairy",
+      "nuts": "Nuts",
+      "eggs": "Eggs",
+      "seafood": "Seafood",
+      "soy": "Soy",
+      "sesame": "Sesame",
+      "vegetarian": "Vegetarian",
+      "vegan": "Vegan",
+      "halal_only": "Halal only"
+    }
+  },
+  "charityReg": {
+    "orgName": "Organization Name",
+    "description": "Description",
+    "region": "Region",
+    "contactPhone": "Contact Phone",
+    "uploadDoc": "Upload Registration Document",
+    "uploadSuccess": "Document uploaded successfully",
+    "uploadError": "Document upload failed. Please check the file type and size (max 5MB).",
+    "submitPending": "✅ Registration complete! Your organization has been verified and is now active.",
+    "next": "Next",
+    "submit": "Submit",
+    "orgNamePlaceholder": "e.g. Al-Baraka Charity Society",
+    "descriptionPlaceholder": "Describe your organization and how you help the community…",
+    "contactPhonePlaceholder": "e.g. 0590000000",
+    "selectDoc": "Select document file",
+    "chooseOnMap": "Choose on map",
+    "tapToOpenMap": "Tap to open the map and pin your location",
+    "tapToChange": "Tap to change",
+    "uploading": "Uploading document…",
+    "submitting": "Submitting registration…",
+    "approvalNote": "If your registration number matches our records, your account will be activated immediately.",
+    "screenTitle": "Organization Details",
+    "screenSubtitle": "Tell us about your charity organization",
+    "docScreenTitle": "Registration Document",
+    "docScreenSubtitle": "Upload your official charity registration certificate",
+    "docHint": "Accepted: JPEG, PNG, PDF — max 5 MB",
+    "retryUpload": "Retry Upload",
+    "locationLabel": "Organization Region",
+    "registrationNumber": "Registration Number",
+    "registrationNumberPlaceholder": "e.g. MOI-10002",
+    "registrationNumberHint": "Your official number issued by the Ministry of Interior (Law No. 1 of 2000)",
+    "regionPlaceholder": "e.g. Nablus",
+    "validationOrgName": "Please enter your organization name",
+    "validationDescription": "Please describe your organization",
+    "validationRegion": "Please enter your region or city",
+    "validationRegistrationNumber": "Please enter your Ministry of Interior registration number",
+    "validationLocation": "Please select your organization location on the map",
+    "validationPhone": "Please enter a contact phone number",
+    "validationDoc": "Please upload a registration document"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "quantity": "Quantity",
+    "perItem": "per item",
+    "total": "Total",
+    "cashOnPickup": "Cash on Pickup",
+    "cashNote": "Pay cash when you collect your order",
+    "terms": "By reserving, you agree to our Terms & Conditions",
+    "reserve": "Reserve Now",
+    "donate": "Donate to Charity",
+    "loading": "Processing…",
+    "error": "Something went wrong. Please try again.",
+    "today": "Today",
+    "pickup": "Pickup Window",
+    "itemsAvailable": "{count} available"
+  },
+  "impactCelebration": {
+    "titleReserve": "Great save!",
+    "titleDonate": "Amazing donation!",
+    "subtitleReserve": "You just rescued food from going to waste.",
+    "subtitleDonate": "You just helped feed someone in need.",
+    "co2Label": "CO₂ saved",
+    "co2Grams": "g",
+    "co2Kg": "kg",
+    "equivalent": "Like not driving {km} km",
+    "moneySaved": "₪{amount} saved",
+    "points": "+{pts} pts",
+    "badgeEarned": "New badge earned!",
+    "viewDetails": "See Order Details",
+    "backHome": "Back to Home"
+  },
+  "orderConfirmed": {
+    "title": "Reservation Confirmed!",
+    "subtitle": "Your order is reserved. Pick it up before the window closes!",
+    "orderId": "Order ID",
+    "store": "Store",
+    "pickup": "Pickup Window",
+    "quantity": "Quantity",
+    "total": "Total",
+    "cashReminder": "Remember: Pay cash when you pick up your order",
+    "backHome": "Back to Home"
+  },
+  "charitySelector": {
+    "title": "Choose a Charity",
+    "subtitle": "Select a charity to receive your donation",
+    "verified": "Verified",
+    "loading": "Loading charities…",
+    "error": "Could not load charities. Please try again.",
+    "retry": "Retry",
+    "empty": "No charities available",
+    "confirm": "Confirm Donation",
+    "cancel": "Cancel",
+    "selected": "Selected",
+    "selectToConfirm": "Select a charity above to continue"
+  },
+  "donationConfirmed": {
+    "title": "Donation Sent!",
+    "subtitle": "Your donation is on its way!",
+    "thankYou": "Thank you for making a difference!",
+    "charity": "Charity",
+    "item": "Item",
+    "quantity": "Quantity",
+    "pickup": "Pickup Window",
+    "backHome": "Back to Home"
+  },
+  "profile": {
+    "title": "Profile",
+    "points": "pts",
+    "co2Saved": "CO₂ Saved",
+    "kg": "kg",
+    "badges": "My Badges",
+    "noBadges": "No badges yet",
+    "tabs": {
+      "orders": "Orders",
+      "donations": "Donations"
+    },
+    "ordersEmpty": "No completed orders yet",
+    "donationsEmpty": "No donations yet",
+    "leaveReview": "Leave Review",
+    "status": {
+      "COMPLETED": "Completed",
+      "RESERVED": "Reserved",
+      "CANCELLED": "Cancelled"
+    },
+    "review": {
+      "title": "Rate Your Experience",
+      "ratingOverall": "Overall",
+      "ratingPickup": "Pickup",
+      "ratingQuality": "Quality",
+      "ratingVariety": "Variety",
+      "commentPlaceholder": "Add a comment (optional)",
+      "submit": "Submit Review",
+      "submitting": "Submitting…",
+      "success": "Review submitted!",
+      "alreadyReviewed": "Already reviewed",
+      "error": "Something went wrong"
+    },
+    "signOut": "Sign Out",
+    "loading": "Loading profile…",
+    "error": "Could not load profile. Please try again.",
+    "retry": "Retry"
+  },
+  "listingForm": {
+    "createTitle": "New Listing",
+    "editTitle": "Edit Listing",
+    "publish": "Publish Listing",
+    "save": "Save Changes",
+    "saving": "Saving…",
+    "fields": {
+      "title": "Listing Title",
+      "titlePlaceholder": "e.g. Evening Surprise Bag",
+      "type": "Type",
+      "category": "Category",
+      "pricing": "Pricing (₪)",
+      "original": "Original",
+      "discounted": "Discounted",
+      "quantity": "Available Quantity",
+      "pickupWindow": "Pickup Window (HH:MM)",
+      "from": "From",
+      "to": "To",
+      "freshness": "Freshness",
+      "allergenNote": "Allergen Note",
+      "allergenPlaceholder": "e.g. Contains gluten, nuts…",
+      "photoUrl": "Photo URL",
+      "optional": "(optional)"
+    },
+    "types": {
+      "MEAL_BAG": "Surprise Bag",
+      "SPECIFIC_PARCEL": "Specific Parcel"
+    },
+    "categories": {
+      "MEALS": "Meals",
+      "BREAD_AND_PASTRIES": "Bread & Pastries",
+      "GROCERIES": "Groceries",
+      "MIXED": "Mixed"
+    },
+    "freshness": {
+      "eat_today": "Eat Today",
+      "fresh_tonight": "Fresh Tonight",
+      "good_1_2_days": "1–2 Days"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again."
+    }
+  },
+  "community": {
+    "suspendedMeals": "Free Meals 💚",
+    "suspendedMealsBadge": "Free",
+    "ramadanBags": "Ramadan Bags 🌙",
+    "ramadanBanner": "Ramadan Mubarak — Share your iftar",
+    "postMeal": "Share a Free Meal",
+    "postMealTitle": "Meal title",
+    "postMealTitlePlaceholder": "e.g. Homemade lunch today",
+    "postMealQty": "Quantity",
+    "postMealPickupFrom": "Pickup from (HH:MM)",
+    "postMealPickupTo": "Pickup to (HH:MM)",
+    "postMealSubmit": "Share Meal",
+    "postMealSubmitting": "Sharing…",
+    "postMealSuccess": "Meal shared! Someone will claim it soon.",
+    "postMealError": "Could not share meal. Please try again.",
+    "claim": "Claim",
+    "claiming": "Claiming…",
+    "claimSuccess": "Claimed! Pick it up soon.",
+    "claimError": "Could not claim. Please try again.",
+    "freeLabel": "FREE",
+    "empty": "No free meals right now",
+    "emptySub": "Be the first to share one!",
+    "emptyRamadan": "No Ramadan bags right now"
+  },
+  "sellerOrders": {
+    "title": "Orders",
+    "loading": "Loading orders…",
+    "error": "Could not load orders. Please try again.",
+    "retry": "Retry",
+    "empty": "No orders yet",
+    "emptySub": "Orders placed by buyers will appear here",
+    "buyer": "Buyer",
+    "qty": "Qty",
+    "total": "Total",
+    "status": {
+      "RESERVED": "Reserved",
+      "COMPLETED": "Picked Up",
+      "CANCELLED": "Cancelled",
+      "DONATED": "Donated"
+    }
+  },
+  "sellerSettings": {
+    "title": "Store Settings",
+    "businessName": "Business Name",
+    "description": "Description",
+    "phone": "Contact Phone",
+    "website": "Website",
+    "save": "Save Changes",
+    "saving": "Saving…",
+    "success": "Settings saved!",
+    "error": "Could not save settings. Please try again."
+  },
+  "sellerDonate": {
+    "title": "Donate Surplus Food",
+    "subtitle": "Select a charity to receive your surplus food donation",
+    "selectCharity": "Select a Charity",
+    "quantity": "Quantity to Donate",
+    "selectListing": "Select a Listing",
+    "donate": "Donate Now",
+    "donating": "Donating…",
+    "success": "Donation sent successfully!",
+    "error": "Could not send donation. Please try again.",
+    "loading": "Loading charities…",
+    "fetchError": "Could not load charities.",
+    "noCharities": "No charities available"
+  },
+  "charityDashboard": {
+    "title": "Charity Dashboard",
+    "tabs": {
+      "pending": "Pending",
+      "history": "History"
+    },
+    "stats": {
+      "total": "Total",
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "pickedUp": "Picked Up"
+    },
+    "empty": {
+      "pending": "No pending donations",
+      "pendingSub": "Donations from sellers will appear here",
+      "history": "No donation history yet",
+      "historySub": "Confirmed and completed donations will appear here"
+    },
+    "donationFrom": "From",
+    "qty": "Qty",
+    "pickup": "Pickup",
+    "status": {
+      "PENDING": "Pending",
+      "CONFIRMED": "Confirmed",
+      "PICKED_UP": "Picked Up",
+      "CANCELLED": "Cancelled"
+    },
+    "actions": {
+      "confirmPickup": "Confirm Pickup",
+      "uploadProof": "Upload Proof",
+      "confirmWithProof": "Confirm with Proof",
+      "confirming": "Confirming…"
+    },
+    "proofUploaded": "Proof uploaded",
+    "successPickup": "Donation marked as picked up!",
+    "successProof": "Donation confirmed with proof!",
+    "error": "Something went wrong. Please try again.",
+    "loading": "Loading donations…",
+    "fetchError": "Could not load donations. Please try again.",
+    "retry": "Retry"
+  },
+  "forgotPassword": {
+    "title": "Forgot Password?",
+    "subtitle": "Enter your phone number and we'll send you a reset code",
+    "phonePlaceholder": "Enter your phone number",
+    "sendCode": "Send Reset Code",
+    "sending": "Sending…",
+    "success": "Code sent to your phone",
+    "invalidPhone": "Please enter a valid 10-digit phone number",
+    "error": "Could not send code. Please try again."
+  },
+  "resetPassword": {
+    "title": "Reset Password",
+    "subtitle": "Enter the code we sent you and set a new password",
+    "otpPlaceholder": "6-digit code",
+    "newPasswordPlaceholder": "New password",
+    "confirmPasswordPlaceholder": "Confirm new password",
+    "reset": "Reset Password",
+    "resetting": "Resetting…",
+    "success": "Password reset successfully. Please sign in.",
+    "invalidOtp": "Please enter the 6-digit code",
+    "invalidPassword": "Password must be at least 6 characters",
+    "passwordMismatch": "Passwords do not match",
+    "error": "Could not reset password. Please try again."
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "subtitle": "LeftO Management",
+    "tabs": {
+      "sellers": "Sellers",
+      "charities": "Charities",
+      "users": "Users"
+    },
+    "sellers": {
+      "sectionTitle": "Pending Seller Applications",
+      "empty": "No pending seller applications",
+      "approveTitle": "Approve Seller",
+      "rejectTitle": "Reject Seller",
+      "loading": "Could not load pending sellers."
+    },
+    "charities": {
+      "sectionTitle": "Pending Charity Applications",
+      "empty": "No pending charity applications",
+      "approveTitle": "Approve Charity",
+      "rejectTitle": "Reject Charity",
+      "loading": "Could not load pending charities."
+    },
+    "users": {
+      "sectionTitle": "All Users",
+      "empty": "No users found",
+      "loading": "Could not load users.",
+      "detailTitle": "User Detail"
+    },
+    "actions": {
+      "approve": "Approve",
+      "reject": "Reject",
+      "viewDoc": "View",
+      "retry": "Retry",
+      "signOut": "Sign Out",
+      "cancel": "Cancel",
+      "confirm": "Confirm"
+    },
+    "applied": "Applied",
+    "joined": "Joined",
+    "verifiedSeller": "Verified Seller",
+    "verifiedCharity": "Verified Charity"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "loading": "Loading favorites…",
+    "error": "Could not load favorites. Please try again.",
+    "retry": "Retry",
+    "emptyTitle": "No favorites yet",
+    "emptySubtitle": "No favorites yet — start saving stores!",
+    "browseStores": "Browse Stores",
+    "addedToast": "Added to favorites ❤️",
+    "removedToast": "Removed from favorites",
+    "errorToast": "Something went wrong. Please try again.",
+    "surpriseBag": "Surprise Bag",
+    "specificParcel": "Specific Parcel",
+    "soldOut": "Sold Out",
+    "itemsLeft": "{count} left",
+    "pickupWindow": "Pickup {start} – {end}",
+    "distanceKm": "{dist} km away",
+    "notificationOn": "Notifications on",
+    "notificationOff": "Notifications off",
+    "removeFavorite": "Remove from favorites"
+  }
+}
